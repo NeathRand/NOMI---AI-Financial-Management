@@ -1,0 +1,12 @@
+{"input": "POS DEBIT TIM HORTONS #4821 TORONTO ON -6.79", "output": {"merchant": "Tim Hortons", "category": "coffee", "recurring": false, "needs_review": false}}
+{"input": "PRESTO FARE PAYMENT -3.35", "output": {"merchant": "Presto", "category": "transit", "recurring": false, "needs_review": false}}
+{"input": "NETFLIX.COM MONTHLY -16.99", "output": {"merchant": "Netflix", "category": "subscriptions", "recurring": true, "needs_review": false}}
+{"input": "MONTHLY RENT PAYMENT -1850.00", "output": {"merchant": null, "category": "housing", "recurring": true, "needs_review": false}}
+{"input": "UBER 14.20", "output": {"merchant": "Uber", "category": "other", "recurring": false, "needs_review": true}}
+{"input": "COSTCO WHOLESALE -141.22", "output": {"merchant": "Costco", "category": "shopping", "recurring": false, "needs_review": true}}
+{"input": "PAYROLL DEPOSIT NORTHWIND STUDIO +2140.00", "output": {"merchant": "Northwind Studio", "category": "income", "recurring": false, "needs_review": false}}
+{"input": "LOBLAWS #1042 -67.83", "output": {"merchant": "Loblaws", "category": "groceries", "recurring": false, "needs_review": false}}
+{"input": "DOORDASH *BURGER JOINT -24.61", "output": {"merchant": "Burger Joint", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "UNKNOWN POS 8841QX -19.99", "output": {"merchant": null, "category": "other", "recurring": false, "needs_review": true}}
+{"input": "POS CREDIT APPLE.COM #4233 TORONTO ON -3349.42", "output": {"merchant": "Apple.com", "category": "other", "recurring": false, "needs_review": true}}
+{"input": "INTERNET CHARGERogers -80.00", "output": {"merchant": "Rogers", "category": "subscriptions", "recurring": true, "needs_review": false}}
