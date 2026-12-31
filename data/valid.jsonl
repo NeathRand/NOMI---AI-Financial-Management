@@ -1,0 +1,100 @@
+{"input": "E-TRANSFER SENT TO SAM PATEL -297.53", "output": {"merchant": "Sam Patel", "category": "transfer", "recurring": false, "needs_review": true}}
+{"input": "CITYRIDE TRIP -26.79", "output": {"merchant": "CityRide", "category": "transit", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT HOMESTYLE LIVING #4206 TORONTO ON -128.10", "output": {"merchant": "HomeStyle Living", "category": "shopping", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT TECHNEST ELECTRONICS #7994 TORONTO ON -233.41", "output": {"merchant": "TechNest Electronics", "category": "shopping", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT HEALTHMART PHARMACY #8885 TORONTO ON -84.83", "output": {"merchant": "HealthMart Pharmacy", "category": "health", "recurring": false, "needs_review": true}}
+{"input": "POS DEBIT WELLNESS DRUG STORE #1890 TORONTO ON -10.56", "output": {"merchant": "Wellness Drug Store", "category": "health", "recurring": false, "needs_review": true}}
+{"input": "E-TRANSFER SENT TO ALEX MORGAN -340.04", "output": {"merchant": "Alex Morgan", "category": "transfer", "recurring": false, "needs_review": true}}
+{"input": "CITY BUS LINES FARE PAYMENT -5.89", "output": {"merchant": "City Bus Lines", "category": "transit", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT COPPER CUP COFFEE #9011 TORONTO ON -8.32", "output": {"merchant": "Copper Cup Coffee", "category": "coffee", "recurring": false, "needs_review": false}}
+{"input": "HARBOURVIEW RESIDENCES MONTHLY RENT -911.57", "output": {"merchant": "Harbourview Residences", "category": "housing", "recurring": true, "needs_review": false}}
+{"input": "POS DEBIT WELLNESS DRUG STORE #5855 TORONTO ON -34.53", "output": {"merchant": "Wellness Drug Store", "category": "health", "recurring": false, "needs_review": true}}
+{"input": "CITYRIDE TRIP -9.56", "output": {"merchant": "CityRide", "category": "transit", "recurring": false, "needs_review": false}}
+{"input": "INTEREST CHARGE -26.41", "output": {"merchant": null, "category": "fees", "recurring": false, "needs_review": false}}
+{"input": "STUDENT HOUSING CO MONTHLY RENT -2076.16", "output": {"merchant": "Student Housing Co", "category": "housing", "recurring": true, "needs_review": false}}
+{"input": "NORTHERN RAIL JOURNEYS BOOKING -773.53", "output": {"merchant": "Northern Rail Journeys", "category": "travel", "recurring": false, "needs_review": false}}
+{"input": "METROCAB TRIP -21.84", "output": {"merchant": "MetroCab", "category": "transit", "recurring": false, "needs_review": false}}
+{"input": "NORTHGRID ELECTRIC BILL PAYMENT -154.51", "output": {"merchant": "NorthGrid Electric", "category": "utilities", "recurring": true, "needs_review": false}}
+{"input": "METROCAB TRIP -32.22", "output": {"merchant": "MetroCab", "category": "transit", "recurring": false, "needs_review": false}}
+{"input": "MUSICWAVE MONTHLY SUBSCRIPTION -24.29", "output": {"merchant": "MusicWave", "category": "subscriptions", "recurring": true, "needs_review": false}}
+{"input": "POS DEBIT EXAMPREP SERVICES #6226 TORONTO ON -160.33", "output": {"merchant": "ExamPrep Services", "category": "education", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT BURGER BARN #4320 TORONTO ON -78.42", "output": {"merchant": "Burger Barn", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT SPORTZONE OUTLET #6482 TORONTO ON -245.92", "output": {"merchant": "SportZone Outlet", "category": "shopping", "recurring": false, "needs_review": false}}
+{"input": "QUICKEATS *PIZZA PALACE -54.60", "output": {"merchant": "Pizza Palace", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "QUICKEATS *TACO TRUCK CO -55.02", "output": {"merchant": "Taco Truck Co", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "QUICKEATS *TACO TRUCK CO -20.84", "output": {"merchant": "Taco Truck Co", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "QUICKEATS *TACO TRUCK CO -45.95", "output": {"merchant": "Taco Truck Co", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "E-TRANSFER SENT TO JAMIE LEE -188.37", "output": {"merchant": "Jamie Lee", "category": "transfer", "recurring": false, "needs_review": true}}
+{"input": "POS DEBIT NORTH ROAST COFFEE #7580 TORONTO ON -6.70", "output": {"merchant": "North Roast Coffee", "category": "coffee", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT CAREPLUS PHARMACY #5035 TORONTO ON -16.39", "output": {"merchant": "CarePlus Pharmacy", "category": "health", "recurring": false, "needs_review": true}}
+{"input": "METRO INTERNET BILL PAYMENT -126.71", "output": {"merchant": "Metro Internet", "category": "utilities", "recurring": true, "needs_review": false}}
+{"input": "POS DEBIT NORTH ROAST COFFEE #9995 TORONTO ON -7.40", "output": {"merchant": "North Roast Coffee", "category": "coffee", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT FRESH VALLEY MARKET #8173 TORONTO ON -35.57", "output": {"merchant": "Fresh Valley Market", "category": "groceries", "recurring": false, "needs_review": false}}
+{"input": "METRO INTERNET BILL PAYMENT -58.29", "output": {"merchant": "Metro Internet", "category": "utilities", "recurring": true, "needs_review": false}}
+{"input": "UNKNOWN POS 2UX8YU -116.07", "output": {"merchant": null, "category": "other", "recurring": false, "needs_review": true}}
+{"input": "MONTHLY ACCOUNT FEE -10.62", "output": {"merchant": null, "category": "fees", "recurring": true, "needs_review": false}}
+{"input": "UNKNOWN POS 35RM2P -103.56", "output": {"merchant": null, "category": "other", "recurring": false, "needs_review": true}}
+{"input": "QUICKEATS *TACO TRUCK CO -23.23", "output": {"merchant": "Taco Truck Co", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT GREEN BASKET GROCERY #5708 TORONTO ON -139.13", "output": {"merchant": "Green Basket Grocery", "category": "groceries", "recurring": false, "needs_review": false}}
+{"input": "REFUND NORTH ROAST COFFEE +52.21", "output": {"merchant": "North Roast Coffee", "category": "coffee", "recurring": false, "needs_review": false}}
+{"input": "QUICKEATS *NOODLE HOUSE -56.04", "output": {"merchant": "Noodle House", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "REFUND HARVEST LANE MARKET +43.68", "output": {"merchant": "Harvest Lane Market", "category": "groceries", "recurring": false, "needs_review": false}}
+{"input": "UNKNOWN POS TF1M38 -94.33", "output": {"merchant": null, "category": "other", "recurring": false, "needs_review": true}}
+{"input": "POS DEBIT MAPLE STREET COFFEE #9868 TORONTO ON -5.47", "output": {"merchant": "Maple Street Coffee", "category": "coffee", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT TECHNEST ELECTRONICS #6392 TORONTO ON -63.65", "output": {"merchant": "TechNest Electronics", "category": "shopping", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT GOLDEN FORK DINER #2298 TORONTO ON -15.18", "output": {"merchant": "Golden Fork Diner", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT CITY FRESH FOODS #7715 TORONTO ON -156.67", "output": {"merchant": "City Fresh Foods", "category": "groceries", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT SPORTZONE OUTLET #454 TORONTO ON -98.42", "output": {"merchant": "SportZone Outlet", "category": "shopping", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT GRANDMART WHOLESALE #4209 TORONTO ON -128.23", "output": {"merchant": "GrandMart Wholesale", "category": "shopping", "recurring": false, "needs_review": true}}
+{"input": "POS DEBIT HOMESTYLE LIVING #8770 TORONTO ON -198.37", "output": {"merchant": "HomeStyle Living", "category": "shopping", "recurring": false, "needs_review": false}}
+{"input": "INTEREST CHARGE -29.56", "output": {"merchant": null, "category": "fees", "recurring": false, "needs_review": false}}
+{"input": "INTEREST CHARGE -17.24", "output": {"merchant": null, "category": "fees", "recurring": false, "needs_review": false}}
+{"input": "UNKNOWN POS 507ZF1 -40.34", "output": {"merchant": null, "category": "other", "recurring": false, "needs_review": true}}
+{"input": "POS DEBIT GOLDEN FORK DINER #8952 TORONTO ON -51.96", "output": {"merchant": "Golden Fork Diner", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "UNKNOWN POS 9Q6HQN -17.17", "output": {"merchant": null, "category": "other", "recurring": false, "needs_review": true}}
+{"input": "WANDERSTAY RENTALS BOOKING -289.94", "output": {"merchant": "WanderStay Rentals", "category": "travel", "recurring": false, "needs_review": false}}
+{"input": "STREAMBOX MONTHLY SUBSCRIPTION -16.81", "output": {"merchant": "StreamBox", "category": "subscriptions", "recurring": true, "needs_review": false}}
+{"input": "METROCAB TRIP -22.29", "output": {"merchant": "MetroCab", "category": "transit", "recurring": false, "needs_review": false}}
+{"input": "NORTHGRID ELECTRIC BILL PAYMENT -57.41", "output": {"merchant": "NorthGrid Electric", "category": "utilities", "recurring": true, "needs_review": false}}
+{"input": "E-TRANSFER SENT TO JAMIE LEE -13.46", "output": {"merchant": "Jamie Lee", "category": "transfer", "recurring": false, "needs_review": true}}
+{"input": "REFUND GREEN BASKET GROCERY +27.83", "output": {"merchant": "Green Basket Grocery", "category": "groceries", "recurring": false, "needs_review": false}}
+{"input": "E-TRANSFER SENT TO SAM PATEL -180.72", "output": {"merchant": "Sam Patel", "category": "transfer", "recurring": false, "needs_review": true}}
+{"input": "UNKNOWN POS W3HAT8 -85.27", "output": {"merchant": null, "category": "other", "recurring": false, "needs_review": true}}
+{"input": "E-TRANSFER SENT TO TAYLOR NGUYEN -486.62", "output": {"merchant": "Taylor Nguyen", "category": "transfer", "recurring": false, "needs_review": true}}
+{"input": "REFUND MAPLE STREET COFFEE +55.23", "output": {"merchant": "Maple Street Coffee", "category": "coffee", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT NONNA'S KITCHEN #727 TORONTO ON -80.19", "output": {"merchant": "Nonna's Kitchen", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT HARVEST LANE MARKET #3317 TORONTO ON -100.04", "output": {"merchant": "Harvest Lane Market", "category": "groceries", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT ARCADE WORLD #1056 TORONTO ON -40.21", "output": {"merchant": "Arcade World", "category": "entertainment", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT NONNA'S KITCHEN #817 TORONTO ON -31.41", "output": {"merchant": "Nonna's Kitchen", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "PAYROLL DEPOSIT MAPLE HEALTH GROUP +1480.15", "output": {"merchant": "Maple Health Group", "category": "income", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT GALAXY CINEMAS #2186 TORONTO ON -21.47", "output": {"merchant": "Galaxy Cinemas", "category": "entertainment", "recurring": false, "needs_review": false}}
+{"input": "MAPLE HOTELS BOOKING -577.19", "output": {"merchant": "Maple Hotels", "category": "travel", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT BRIGHTPATH TUTORING #7449 TORONTO ON -201.26", "output": {"merchant": "BrightPath Tutoring", "category": "education", "recurring": false, "needs_review": false}}
+{"input": "HARBOURVIEW RESIDENCES MONTHLY RENT -1067.99", "output": {"merchant": "Harbourview Residences", "category": "housing", "recurring": true, "needs_review": false}}
+{"input": "METRO TRANSIT FARE PAYMENT -5.56", "output": {"merchant": "Metro Transit", "category": "transit", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT STARLIGHT THEATRE #6084 TORONTO ON -79.74", "output": {"merchant": "Starlight Theatre", "category": "entertainment", "recurring": false, "needs_review": false}}
+{"input": "CLEARWATER UTILITIES BILL PAYMENT -146.23", "output": {"merchant": "ClearWater Utilities", "category": "utilities", "recurring": true, "needs_review": false}}
+{"input": "PAYROLL DEPOSIT MAPLE HEALTH GROUP +2628.39", "output": {"merchant": "Maple Health Group", "category": "income", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT BURGER BARN #3510 TORONTO ON -31.64", "output": {"merchant": "Burger Barn", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT FRESH VALLEY MARKET #4675 TORONTO ON -146.29", "output": {"merchant": "Fresh Valley Market", "category": "groceries", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT NORTH ROAST COFFEE #3476 TORONTO ON -14.46", "output": {"merchant": "North Roast Coffee", "category": "coffee", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT BURGER BARN #9995 TORONTO ON -78.29", "output": {"merchant": "Burger Barn", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "PAYROLL DEPOSIT NORTHERN LOGISTICS +1672.66", "output": {"merchant": "Northern Logistics", "category": "income", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT PHYSIOWORKS CLINIC #6471 TORONTO ON -148.24", "output": {"merchant": "PhysioWorks Clinic", "category": "health", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT DAILY GRIND COFFEE #1901 TORONTO ON -10.99", "output": {"merchant": "Daily Grind Coffee", "category": "coffee", "recurring": false, "needs_review": false}}
+{"input": "CITY BUS LINES FARE PAYMENT -4.80", "output": {"merchant": "City Bus Lines", "category": "transit", "recurring": false, "needs_review": false}}
+{"input": "CLEARWATER UTILITIES BILL PAYMENT -67.21", "output": {"merchant": "ClearWater Utilities", "category": "utilities", "recurring": true, "needs_review": false}}
+{"input": "UNKNOWN POS WPBSFB -85.17", "output": {"merchant": null, "category": "other", "recurring": false, "needs_review": true}}
+{"input": "POS DEBIT STARLIGHT THEATRE #5985 TORONTO ON -52.71", "output": {"merchant": "Starlight Theatre", "category": "entertainment", "recurring": false, "needs_review": false}}
+{"input": "QUICKEATS *NOODLE HOUSE -43.16", "output": {"merchant": "Noodle House", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "NORTHGRID ELECTRIC BILL PAYMENT -81.00", "output": {"merchant": "NorthGrid Electric", "category": "utilities", "recurring": true, "needs_review": false}}
+{"input": "METROCAB TRIP -22.64", "output": {"merchant": "MetroCab", "category": "transit", "recurring": false, "needs_review": false}}
+{"input": "REFUND NORTH ROAST COFFEE +15.28", "output": {"merchant": "North Roast Coffee", "category": "coffee", "recurring": false, "needs_review": false}}
+{"input": "CITYRIDE TRIP -21.63", "output": {"merchant": "CityRide", "category": "transit", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT NONNA'S KITCHEN #8727 TORONTO ON -84.85", "output": {"merchant": "Nonna's Kitchen", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT CITY FRESH FOODS #106 TORONTO ON -76.56", "output": {"merchant": "City Fresh Foods", "category": "groceries", "recurring": false, "needs_review": false}}
+{"input": "CITY BUS LINES FARE PAYMENT -3.21", "output": {"merchant": "City Bus Lines", "category": "transit", "recurring": false, "needs_review": false}}
+{"input": "PAYROLL DEPOSIT NORTHERN LOGISTICS +3041.01", "output": {"merchant": "Northern Logistics", "category": "income", "recurring": false, "needs_review": false}}
+{"input": "QUICKEATS *TACO TRUCK CO -16.60", "output": {"merchant": "Taco Truck Co", "category": "dining", "recurring": false, "needs_review": false}}
+{"input": "SWIFTRIDE TRIP -13.53", "output": {"merchant": "SwiftRide", "category": "transit", "recurring": false, "needs_review": false}}
+{"input": "POS DEBIT GRANDMART WHOLESALE #4955 TORONTO ON -87.72", "output": {"merchant": "GrandMart Wholesale", "category": "shopping", "recurring": false, "needs_review": true}}
